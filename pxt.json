@@ -1,6 +1,6 @@
 {
     "name": "mintware-car",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "MintWare Car: drive a two-motor 360° servo vehicle with speed and direction, plus radio remote control for micro:bit",
     "dependencies": {
         "core": "*",

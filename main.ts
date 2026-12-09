@@ -80,11 +80,15 @@ namespace mintwareCar {
 
     // mix speed and direction into [left, right], scaled to -1023..1023
     function mix(speed: number, direction: number): number[] {
-        const wheels = mix(speed, direction)
-        let left = wheels[0]
-        let right = wheels[1]
-        lastLeft = left
-        lastRight = right
+        speed = Math.constrain(speed, -MAX, MAX)
+        direction = Math.constrain(direction, -MAX, MAX)
+        let left = speed + direction
+        let right = speed - direction
+        const peak = Math.max(Math.abs(left), Math.abs(right))
+        if (peak > MAX) { // keep the ratio, do not clip
+            left = left * MAX / peak
+            right = right * MAX / peak
+        }
         return [left, right]
     }
 
@@ -101,19 +105,15 @@ namespace mintwareCar {
     //% direction.min=-1023 direction.max=1023 direction.defl=0
     //% group="Vehicle" weight=100
     export function drive(speed: number, direction: number): void {
-        speed = Math.constrain(speed, -MAX, MAX)
-        direction = Math.constrain(direction, -MAX, MAX)
-        let left = speed + direction
-        let right = speed - direction
-        const peak = Math.max(Math.abs(left), Math.abs(right))
-        if (peak > MAX) { // keep the ratio, do not clip
-            left = left * MAX / peak
-            right = right * MAX / peak
-        }
+        const wheels = mix(speed, direction)
+        let left = wheels[0]
+        let right = wheels[1]
         if (reversed) {
             left = -left
             right = -right
         }
+        lastLeft = left
+        lastRight = right
         writeWheel(leftPin, left)
         writeWheel(rightPin, -right) // right servo is mounted mirrored
     }
