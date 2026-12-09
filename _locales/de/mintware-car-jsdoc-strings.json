@@ -17,5 +17,13 @@
     "mintwareCar.sendControl|param|speed": "von -1023 bis 1023",
     "mintwareCar.sendControl|param|direction": "von -1023 bis 1023",
     "mintwareCar.tiltSpeed": "Speed aus der Neigung des micro:bit: nach vorne kippen = positiv, nach hinten = negativ. Kleine Neigungen werden ignoriert (Totzone).",
-    "mintwareCar.tiltDirection": "Richtung aus der Neigung des micro:bit: nach rechts kippen = positiv, nach links = negativ. Kleine Neigungen werden ignoriert (Totzone)."
+    "mintwareCar.tiltDirection": "Richtung aus der Neigung des micro:bit: nach rechts kippen = positiv, nach links = negativ. Kleine Neigungen werden ignoriert (Totzone).",
+    "mintwareCar.leftWheel": "Wert des linken Rads aus dem letzten Fahrbefehl: positiv = vorwärts, negativ = rückwärts. Nach «Fahrzeug stoppen» ist er 0. Nützlich, um auf dem Display anzuzeigen, was das Fahrzeug tut.",
+    "mintwareCar.rightWheel": "Wert des rechten Rads aus dem letzten Fahrbefehl: positiv = vorwärts, negativ = rückwärts. Nach «Fahrzeug stoppen» ist er 0. Nützlich, um auf dem Display anzuzeigen, was das Fahrzeug tut.",
+    "mintwareCar.leftWheelFor": "Wert des linken Rads für einen Speed und eine Richtung, ohne zu fahren. Nützlich auf der Fernbedienung.",
+    "mintwareCar.leftWheelFor|param|speed": "von -1023 bis 1023",
+    "mintwareCar.leftWheelFor|param|direction": "von -1023 bis 1023",
+    "mintwareCar.rightWheelFor": "Wert des rechten Rads für einen Speed und eine Richtung, ohne zu fahren. Nützlich auf der Fernbedienung.",
+    "mintwareCar.rightWheelFor|param|speed": "von -1023 bis 1023",
+    "mintwareCar.rightWheelFor|param|direction": "von -1023 bis 1023"
 }

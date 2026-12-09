@@ -10,5 +10,9 @@
     "mintwareCar.setRadioGroup|block": "groupe radio voiture %group",
     "mintwareCar.sendControl|block": "envoyer vitesse %speed direction %direction",
     "mintwareCar.tiltSpeed|block": "inclinaison vitesse",
-    "mintwareCar.tiltDirection|block": "inclinaison direction"
+    "mintwareCar.tiltDirection|block": "inclinaison direction",
+    "mintwareCar.leftWheel|block": "roue gauche",
+    "mintwareCar.rightWheel|block": "roue droite",
+    "mintwareCar.leftWheelFor|block": "roue gauche pour vitesse %speed direction %direction",
+    "mintwareCar.rightWheelFor|block": "roue droite pour vitesse %speed direction %direction"
 }

@@ -29,6 +29,7 @@ mintwareCar.stop()
 * `stop car` switches both servo signals off, so uncalibrated servos do not creep.
 * `set motor pins left right` changes the pins (P0, P1, P2, P8, P12–P16).
 * `reverse motors` swaps forward and backward if the car drives the wrong way.
+* `left wheel` / `right wheel` report the wheel values of the last `drive` (-1023…1023, 0 after `stop car`). Handy for showing on the display what the vehicle does, also in the simulator.
 * `follow remote control` drives with the values received by radio. The car stops by itself if nothing arrives for 0.5 s.
 
 ## Remote control
@@ -43,6 +44,7 @@ basic.forever(function () {
 
 * `car radio group` sets the group (same on both micro:bits) and the transmit power.
 * `send speed direction` sends both values.
+* `left wheel for speed direction` / `right wheel for speed direction` calculate the wheel values without driving, so the remote control can show them too.
 * `tilt speed` / `tilt direction` turn the tilt of the micro:bit into -1023…1023, with a small dead zone around the flat position.
 
 ## Use as extension

@@ -37,6 +37,9 @@ namespace mintwareCar {
     let rightPin = MintCarPin.P0
     let reversed = false
 
+    let lastLeft = 0
+    let lastRight = 0
+
     let remoteStarted = false
     let remoteSpeed = 0
     let remoteDirection = 0
@@ -73,6 +76,16 @@ namespace mintwareCar {
         if (size <= DEADZONE) return 0
         const scaled = Math.min((size - DEADZONE) * MAX / (MAX - DEADZONE), MAX)
         return raw < 0 ? -scaled : scaled
+    }
+
+    // mix speed and direction into [left, right], scaled to -1023..1023
+    function mix(speed: number, direction: number): number[] {
+        const wheels = mix(speed, direction)
+        let left = wheels[0]
+        let right = wheels[1]
+        lastLeft = left
+        lastRight = right
+        return [left, right]
     }
 
     /**
@@ -113,6 +126,8 @@ namespace mintwareCar {
     //% block="stop car"
     //% group="Vehicle" weight=90
     export function stop(): void {
+        lastLeft = 0
+        lastRight = 0
         pins.analogWritePin(toPin(leftPin), 0)
         pins.analogWritePin(toPin(rightPin), 0)
     }
@@ -182,6 +197,30 @@ namespace mintwareCar {
     }
 
     /**
+     * Value of the left wheel from the last drive command: positive = forward, negative = backward.
+     * It is 0 after stop car. Use it to show on the display what the vehicle does.
+     */
+    //% blockId=mintwarecar_leftwheel
+    //% help=github:mintware-car/docs/left-wheel
+    //% block="left wheel"
+    //% group="Vehicle" weight=50
+    export function leftWheel(): number {
+        return lastLeft
+    }
+
+    /**
+     * Value of the right wheel from the last drive command: positive = forward, negative = backward.
+     * It is 0 after stop car. Use it to show on the display what the vehicle does.
+     */
+    //% blockId=mintwarecar_rightwheel
+    //% help=github:mintware-car/docs/right-wheel
+    //% block="right wheel"
+    //% group="Vehicle" weight=40
+    export function rightWheel(): number {
+        return lastRight
+    }
+
+    /**
      * Set the radio group. Remote control and vehicle need the same group.
      * @param group radio group from 0 to 255, eg: 10
      */
@@ -233,5 +272,35 @@ namespace mintwareCar {
     //% group="Remote" weight=70
     export function tiltDirection(): number {
         return shape(input.acceleration(Dimension.X))
+    }
+
+    /**
+     * Left wheel value for a speed and direction, without driving. Use it on the remote control.
+     * @param speed from -1023 to 1023, eg: 500
+     * @param direction from -1023 to 1023, eg: 0
+     */
+    //% blockId=mintwarecar_leftwheelfor
+    //% help=github:mintware-car/docs/left-wheel-for
+    //% block="left wheel for speed %speed direction %direction"
+    //% speed.min=-1023 speed.max=1023 speed.defl=0
+    //% direction.min=-1023 direction.max=1023 direction.defl=0
+    //% group="Remote" weight=60
+    export function leftWheelFor(speed: number, direction: number): number {
+        return mix(speed, direction)[0]
+    }
+
+    /**
+     * Right wheel value for a speed and direction, without driving. Use it on the remote control.
+     * @param speed from -1023 to 1023, eg: 500
+     * @param direction from -1023 to 1023, eg: 0
+     */
+    //% blockId=mintwarecar_rightwheelfor
+    //% help=github:mintware-car/docs/right-wheel-for
+    //% block="right wheel for speed %speed direction %direction"
+    //% speed.min=-1023 speed.max=1023 speed.defl=0
+    //% direction.min=-1023 direction.max=1023 direction.defl=0
+    //% group="Remote" weight=50
+    export function rightWheelFor(speed: number, direction: number): number {
+        return mix(speed, direction)[1]
     }
 }

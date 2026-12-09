@@ -1,6 +1,6 @@
 {
     "name": "mintware-car",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "MintWare Car: drive a two-motor 360° servo vehicle with speed and direction, plus radio remote control for micro:bit",
     "dependencies": {
         "core": "*",
@@ -18,6 +18,10 @@
         "docs/send-control.md",
         "docs/tilt-speed.md",
         "docs/tilt-direction.md",
+        "docs/left-wheel.md",
+        "docs/right-wheel.md",
+        "docs/left-wheel-for.md",
+        "docs/right-wheel-for.md",
         "_locales/de/mintware-car-strings.json",
         "_locales/de/mintware-car-jsdoc-strings.json",
         "_locales/fr/mintware-car-strings.json",

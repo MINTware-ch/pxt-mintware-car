@@ -10,5 +10,9 @@
     "mintwareCar.setRadioGroup|block": "Fahrzeug Funkgruppe %group",
     "mintwareCar.sendControl|block": "sende Speed %speed Richtung %direction",
     "mintwareCar.tiltSpeed|block": "Speed",
-    "mintwareCar.tiltDirection|block": "Richtung"
+    "mintwareCar.tiltDirection|block": "Richtung",
+    "mintwareCar.leftWheel|block": "linkes Rad",
+    "mintwareCar.rightWheel|block": "rechtes Rad",
+    "mintwareCar.leftWheelFor|block": "linkes Rad bei Speed %speed Richtung %direction",
+    "mintwareCar.rightWheelFor|block": "rechtes Rad bei Speed %speed Richtung %direction"
 }

@@ -17,5 +17,13 @@
     "mintwareCar.sendControl|param|speed": "da -1023 a 1023",
     "mintwareCar.sendControl|param|direction": "da -1023 a 1023",
     "mintwareCar.tiltSpeed": "Velocità dall'inclinazione del micro:bit: in avanti = positivo, indietro = negativo. Le piccole inclinazioni sono ignorate (zona morta).",
-    "mintwareCar.tiltDirection": "Direzione dall'inclinazione del micro:bit: a destra = positivo, a sinistra = negativo. Le piccole inclinazioni sono ignorate (zona morta)."
+    "mintwareCar.tiltDirection": "Direzione dall'inclinazione del micro:bit: a destra = positivo, a sinistra = negativo. Le piccole inclinazioni sono ignorate (zona morta).",
+    "mintwareCar.leftWheel": "Valore della ruota sinistra dell'ultimo comando di guida: positivo = avanti, negativo = indietro. Dopo «ferma l'auto» vale 0. Utile per mostrare sul display cosa fa il veicolo.",
+    "mintwareCar.rightWheel": "Valore della ruota destra dell'ultimo comando di guida: positivo = avanti, negativo = indietro. Dopo «ferma l'auto» vale 0. Utile per mostrare sul display cosa fa il veicolo.",
+    "mintwareCar.leftWheelFor": "Valore della ruota sinistra per una velocità e una direzione, senza guidare. Utile sul telecomando.",
+    "mintwareCar.leftWheelFor|param|speed": "da -1023 a 1023",
+    "mintwareCar.leftWheelFor|param|direction": "da -1023 a 1023",
+    "mintwareCar.rightWheelFor": "Valore della ruota destra per una velocità e una direzione, senza guidare. Utile sul telecomando.",
+    "mintwareCar.rightWheelFor|param|speed": "da -1023 a 1023",
+    "mintwareCar.rightWheelFor|param|direction": "da -1023 a 1023"
 }
