@@ -82,6 +82,7 @@ namespace mintwareCar {
     function mix(speed: number, direction: number): number[] {
         speed = Math.constrain(speed, -MAX, MAX)
         direction = Math.constrain(direction, -MAX, MAX)
+        if (speed < 0) direction = -direction // reversing: steer like a car, the rear goes where you point
         let left = speed + direction
         let right = speed - direction
         const peak = Math.max(Math.abs(left), Math.abs(right))
@@ -94,7 +95,7 @@ namespace mintwareCar {
 
     /**
      * Drive the vehicle. Speed moves it forward or backward, direction steers it.
-     * With speed 0 the vehicle turns on the spot.
+     * With speed 0 the vehicle turns on the spot. When driving backward the steering is inverted, like in a car.
      * @param speed forward (positive) or backward (negative), from -1023 to 1023, eg: 500
      * @param direction right (positive) or left (negative), from -1023 to 1023, eg: 0
      */

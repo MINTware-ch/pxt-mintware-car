@@ -1,6 +1,6 @@
 # drive
 
-Drive the vehicle. **Speed** moves it forward or backward, **direction** steers it. With speed 0 the vehicle turns on the spot.
+Drive the vehicle. **Speed** moves it forward or backward, **direction** steers it. With speed 0 the vehicle turns on the spot. When driving backward the steering is inverted, like in a car.
 
 ```sig
 mintwareCar.drive(500, 0)
