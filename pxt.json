@@ -1,0 +1,27 @@
+{
+    "name": "mintware-car",
+    "version": "0.1.0",
+    "description": "MintWare Car: drive a two-motor 360° servo vehicle with speed and direction, plus radio remote control for micro:bit",
+    "dependencies": {
+        "core": "*",
+        "radio": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "_locales/de/mintware-car-strings.json",
+        "_locales/de/mintware-car-jsdoc-strings.json",
+        "_locales/fr/mintware-car-strings.json",
+        "_locales/fr/mintware-car-jsdoc-strings.json",
+        "_locales/it/mintware-car-strings.json",
+        "_locales/it/mintware-car-jsdoc-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj",
+    "public": true
+}

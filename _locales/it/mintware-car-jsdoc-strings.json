@@ -1,0 +1,21 @@
+{
+    "mintwareCar": "Guida un veicolo con due servo 360° tramite velocità e direzione e controllalo via radio.",
+    "MintCarPin": "Pin di MintWare Car. Sono offerti solo pin senza conflitti.",
+    "mintwareCar.drive": "Guida il veicolo. La velocità lo muove avanti o indietro, la direzione lo sterza. Con velocità 0 ruota sul posto.",
+    "mintwareCar.drive|param|speed": "avanti (positivo) o indietro (negativo), da -1023 a 1023",
+    "mintwareCar.drive|param|direction": "destra (positivo) o sinistra (negativo), da -1023 a 1023",
+    "mintwareCar.stop": "Ferma entrambi i motori.",
+    "mintwareCar.setPins": "Sceglie i pin dei due motori. Predefinito: sinistro P1, destro P0.",
+    "mintwareCar.setPins|param|left": "pin del motore sinistro",
+    "mintwareCar.setPins|param|right": "pin del motore destro",
+    "mintwareCar.reverseMotors": "Inverte il senso di rotazione di entrambi i motori. Utile se l'auto va indietro con velocità positiva.",
+    "mintwareCar.reverseMotors|param|reverse": "true scambia avanti e indietro",
+    "mintwareCar.followRemote": "Segue il telecomando: il veicolo si muove con i valori ricevuti via radio. Si ferma da solo se per mezzo secondo non arriva nulla. Da chiamare una volta all'inizio, dopo aver impostato il gruppo radio.",
+    "mintwareCar.setRadioGroup": "Imposta il gruppo radio. Telecomando e veicolo devono avere lo stesso gruppo.",
+    "mintwareCar.setRadioGroup|param|group": "gruppo radio da 0 a 255",
+    "mintwareCar.sendControl": "Invia velocità e direzione al veicolo.",
+    "mintwareCar.sendControl|param|speed": "da -1023 a 1023",
+    "mintwareCar.sendControl|param|direction": "da -1023 a 1023",
+    "mintwareCar.tiltSpeed": "Velocità dall'inclinazione del micro:bit: in avanti = positivo, indietro = negativo. Le piccole inclinazioni sono ignorate (zona morta).",
+    "mintwareCar.tiltDirection": "Direzione dall'inclinazione del micro:bit: a destra = positivo, a sinistra = negativo. Le piccole inclinazioni sono ignorate (zona morta)."
+}

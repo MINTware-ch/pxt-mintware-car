@@ -1,0 +1,14 @@
+{
+    "mintwareCar|block": "MintWare Car",
+    "{id:group}Vehicle": "Fahrzeug",
+    "{id:group}Remote": "Fernbedienung",
+    "mintwareCar.drive|block": "fahre Speed %speed Richtung %direction",
+    "mintwareCar.stop|block": "Fahrzeug stoppen",
+    "mintwareCar.setPins|block": "setze Motor-Pins links %left rechts %right",
+    "mintwareCar.reverseMotors|block": "Motoren umkehren %reverse",
+    "mintwareCar.followRemote|block": "Fernbedienung folgen",
+    "mintwareCar.setRadioGroup|block": "Fahrzeug Funkgruppe %group",
+    "mintwareCar.sendControl|block": "sende Speed %speed Richtung %direction",
+    "mintwareCar.tiltSpeed|block": "Neigung Speed",
+    "mintwareCar.tiltDirection|block": "Neigung Richtung"
+}

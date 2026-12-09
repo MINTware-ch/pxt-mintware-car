@@ -1,0 +1,14 @@
+{
+    "mintwareCar|block": "MintWare Car",
+    "{id:group}Vehicle": "Veicolo",
+    "{id:group}Remote": "Telecomando",
+    "mintwareCar.drive|block": "guida velocità %speed direzione %direction",
+    "mintwareCar.stop|block": "ferma l'auto",
+    "mintwareCar.setPins|block": "imposta pin motori sinistro %left destro %right",
+    "mintwareCar.reverseMotors|block": "inverti i motori %reverse",
+    "mintwareCar.followRemote|block": "segui il telecomando",
+    "mintwareCar.setRadioGroup|block": "gruppo radio auto %group",
+    "mintwareCar.sendControl|block": "invia velocità %speed direzione %direction",
+    "mintwareCar.tiltSpeed|block": "inclinazione velocità",
+    "mintwareCar.tiltDirection|block": "inclinazione direzione"
+}

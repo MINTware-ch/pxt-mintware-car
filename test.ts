@@ -1,0 +1,8 @@
+mintwareCar.setRadioGroup(10)
+mintwareCar.setPins(MintCarPin.P1, MintCarPin.P0)
+mintwareCar.reverseMotors(false)
+mintwareCar.drive(500, 0)
+mintwareCar.drive(0, 300)
+mintwareCar.stop()
+mintwareCar.followRemote()
+mintwareCar.sendControl(mintwareCar.tiltSpeed(), mintwareCar.tiltDirection())

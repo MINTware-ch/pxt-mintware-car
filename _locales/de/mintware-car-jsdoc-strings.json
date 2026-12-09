@@ -1,0 +1,21 @@
+{
+    "mintwareCar": "Fahrzeug mit zwei 360°-Servos über Speed und Richtung fahren und per Funk fernsteuern.",
+    "MintCarPin": "Pins von MintWare Car. Es werden nur Pins ohne Konflikte angeboten.",
+    "mintwareCar.drive": "Fährt das Fahrzeug. Speed bewegt es vorwärts oder rückwärts, Richtung lenkt es. Bei Speed 0 dreht es an Ort.",
+    "mintwareCar.drive|param|speed": "vorwärts (positiv) oder rückwärts (negativ), von -1023 bis 1023",
+    "mintwareCar.drive|param|direction": "rechts (positiv) oder links (negativ), von -1023 bis 1023",
+    "mintwareCar.stop": "Stoppt beide Motoren.",
+    "mintwareCar.setPins": "Wählt die Pins der beiden Motoren. Standard: links P1, rechts P0.",
+    "mintwareCar.setPins|param|left": "Pin des linken Motors",
+    "mintwareCar.setPins|param|right": "Pin des rechten Motors",
+    "mintwareCar.reverseMotors": "Kehrt den Drehsinn beider Motoren um. Nützlich, wenn das Fahrzeug bei positivem Speed rückwärts fährt.",
+    "mintwareCar.reverseMotors|param|reverse": "true vertauscht vorwärts und rückwärts",
+    "mintwareCar.followRemote": "Folgt der Fernbedienung: Das Fahrzeug fährt mit den per Funk empfangenen Werten. Es stoppt von selbst, wenn eine halbe Sekunde nichts ankommt. Einmal am Anfang aufrufen, nach dem Setzen der Funkgruppe.",
+    "mintwareCar.setRadioGroup": "Setzt die Funkgruppe. Fernbedienung und Fahrzeug brauchen dieselbe Gruppe.",
+    "mintwareCar.setRadioGroup|param|group": "Funkgruppe von 0 bis 255",
+    "mintwareCar.sendControl": "Sendet Speed und Richtung an das Fahrzeug.",
+    "mintwareCar.sendControl|param|speed": "von -1023 bis 1023",
+    "mintwareCar.sendControl|param|direction": "von -1023 bis 1023",
+    "mintwareCar.tiltSpeed": "Speed aus der Neigung des micro:bit: nach vorne kippen = positiv, nach hinten = negativ. Kleine Neigungen werden ignoriert (Totzone).",
+    "mintwareCar.tiltDirection": "Richtung aus der Neigung des micro:bit: nach rechts kippen = positiv, nach links = negativ. Kleine Neigungen werden ignoriert (Totzone)."
+}

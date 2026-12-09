@@ -1,0 +1,21 @@
+{
+    "mintwareCar": "Faire rouler un véhicule à deux servos 360° avec vitesse et direction, et le piloter par radio.",
+    "MintCarPin": "Broches de MintWare Car. Seules les broches sans conflit sont proposées.",
+    "mintwareCar.drive": "Fait rouler le véhicule. La vitesse l'avance ou le recule, la direction le dirige. À vitesse 0, il tourne sur place.",
+    "mintwareCar.drive|param|speed": "avant (positif) ou arrière (négatif), de -1023 à 1023",
+    "mintwareCar.drive|param|direction": "droite (positif) ou gauche (négatif), de -1023 à 1023",
+    "mintwareCar.stop": "Arrête les deux moteurs.",
+    "mintwareCar.setPins": "Choisit les broches des deux moteurs. Par défaut : gauche P1, droite P0.",
+    "mintwareCar.setPins|param|left": "broche du moteur gauche",
+    "mintwareCar.setPins|param|right": "broche du moteur droit",
+    "mintwareCar.reverseMotors": "Inverse le sens de rotation des deux moteurs. Utile si la voiture roule en arrière avec une vitesse positive.",
+    "mintwareCar.reverseMotors|param|reverse": "true échange avant et arrière",
+    "mintwareCar.followRemote": "Suit la télécommande : le véhicule roule avec les valeurs reçues par radio. Il s'arrête tout seul si rien n'arrive pendant une demi-seconde. À appeler une fois au début, après avoir défini le groupe radio.",
+    "mintwareCar.setRadioGroup": "Définit le groupe radio. La télécommande et le véhicule doivent avoir le même groupe.",
+    "mintwareCar.setRadioGroup|param|group": "groupe radio de 0 à 255",
+    "mintwareCar.sendControl": "Envoie la vitesse et la direction au véhicule.",
+    "mintwareCar.sendControl|param|speed": "de -1023 à 1023",
+    "mintwareCar.sendControl|param|direction": "de -1023 à 1023",
+    "mintwareCar.tiltSpeed": "Vitesse selon l'inclinaison du micro:bit : vers l'avant = positif, vers l'arrière = négatif. Les petites inclinaisons sont ignorées (zone morte).",
+    "mintwareCar.tiltDirection": "Direction selon l'inclinaison du micro:bit : vers la droite = positif, vers la gauche = négatif. Les petites inclinaisons sont ignorées (zone morte)."
+}
