@@ -82,6 +82,7 @@ namespace mintwareCar {
      * @param direction right (positive) or left (negative), from -1023 to 1023, eg: 0
      */
     //% blockId=mintwarecar_drive
+    //% help=github:mintware-car/docs/drive
     //% block="drive speed %speed direction %direction"
     //% speed.min=-1023 speed.max=1023 speed.defl=500
     //% direction.min=-1023 direction.max=1023 direction.defl=0
@@ -108,6 +109,7 @@ namespace mintwareCar {
      * Stop both motors.
      */
     //% blockId=mintwarecar_stop
+    //% help=github:mintware-car/docs/stop
     //% block="stop car"
     //% group="Vehicle" weight=90
     export function stop(): void {
@@ -121,6 +123,7 @@ namespace mintwareCar {
      * @param right pin of the right motor
      */
     //% blockId=mintwarecar_setpins
+    //% help=github:mintware-car/docs/set-pins
     //% block="set motor pins left %left right %right"
     //% left.defl=MintCarPin.P1 right.defl=MintCarPin.P0
     //% group="Vehicle" weight=80
@@ -135,6 +138,7 @@ namespace mintwareCar {
      * @param reverse true swaps forward and backward
      */
     //% blockId=mintwarecar_reverse
+    //% help=github:mintware-car/docs/reverse-motors
     //% block="reverse motors %reverse"
     //% reverse.shadow=toggleYesNo
     //% group="Vehicle" weight=70
@@ -148,6 +152,7 @@ namespace mintwareCar {
      * Call it once at the start, after setting the radio group.
      */
     //% blockId=mintwarecar_follow
+    //% help=github:mintware-car/docs/follow-remote
     //% block="follow remote control"
     //% group="Vehicle" weight=60
     export function followRemote(): void {
@@ -181,6 +186,7 @@ namespace mintwareCar {
      * @param group radio group from 0 to 255, eg: 10
      */
     //% blockId=mintwarecar_setgroup
+    //% help=github:mintware-car/docs/set-radio-group
     //% block="car radio group %group"
     //% group="Remote" weight=100
     //% group.min=0 group.max=255 group.defl=10
@@ -195,6 +201,7 @@ namespace mintwareCar {
      * @param direction from -1023 to 1023, eg: 0
      */
     //% blockId=mintwarecar_send
+    //% help=github:mintware-car/docs/send-control
     //% block="send speed %speed direction %direction"
     //% speed.min=-1023 speed.max=1023 speed.defl=0
     //% direction.min=-1023 direction.max=1023 direction.defl=0
@@ -209,6 +216,7 @@ namespace mintwareCar {
      * Small tilts are ignored (dead zone).
      */
     //% blockId=mintwarecar_tiltspeed
+    //% help=github:mintware-car/docs/tilt-speed
     //% block="tilt speed"
     //% group="Remote" weight=80
     export function tiltSpeed(): number {
@@ -220,6 +228,7 @@ namespace mintwareCar {
      * Small tilts are ignored (dead zone).
      */
     //% blockId=mintwarecar_tiltdirection
+    //% help=github:mintware-car/docs/tilt-direction
     //% block="tilt direction"
     //% group="Remote" weight=70
     export function tiltDirection(): number {

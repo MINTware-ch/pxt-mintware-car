@@ -9,6 +9,6 @@
     "mintwareCar.followRemote|block": "Fernbedienung folgen",
     "mintwareCar.setRadioGroup|block": "Fahrzeug Funkgruppe %group",
     "mintwareCar.sendControl|block": "sende Speed %speed Richtung %direction",
-    "mintwareCar.tiltSpeed|block": "Neigung Speed",
-    "mintwareCar.tiltDirection|block": "Neigung Richtung"
+    "mintwareCar.tiltSpeed|block": "Speed",
+    "mintwareCar.tiltDirection|block": "Richtung"
 }
