@@ -1,4 +1,4 @@
-# MintWare Car for micro:bit
+# MINTware Car for micro:bit
 
 Drive a vehicle with two 360° servos using just two values, and steer it with a second micro:bit over radio.
 

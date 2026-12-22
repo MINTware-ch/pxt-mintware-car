@@ -1,5 +1,5 @@
 {
-    "mintwareCar|block": "MintWare Car",
+    "mintwareCar|block": "MINTware Car",
     "{id:group}Vehicle": "Véhicule",
     "{id:group}Remote": "Télécommande",
     "mintwareCar.drive|block": "rouler vitesse %speed direction %direction",

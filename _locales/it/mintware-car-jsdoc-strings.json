@@ -1,6 +1,6 @@
 {
     "mintwareCar": "Guida un veicolo con due servo 360° tramite velocità e direzione e controllalo via radio.",
-    "MintCarPin": "Pin di MintWare Car. Sono offerti solo pin senza conflitti.",
+    "MintCarPin": "Pin di MINTware Car. Sono offerti solo pin senza conflitti.",
     "mintwareCar.drive": "Guida il veicolo. La velocità lo muove avanti o indietro, la direzione lo sterza. Con velocità 0 ruota sul posto.",
     "mintwareCar.drive|param|speed": "avanti (positivo) o indietro (negativo), da -1023 a 1023",
     "mintwareCar.drive|param|direction": "destra (positivo) o sinistra (negativo), da -1023 a 1023",

@@ -1,5 +1,5 @@
 /**
- * MintWare Car pins. Only pins without conflicts are offered.
+ * MINTware Car pins. Only pins without conflicts are offered.
  */
 enum MintCarPin {
     //% block="P0"
@@ -26,7 +26,7 @@ enum MintCarPin {
  * Drive a vehicle with two 360° servos using speed and direction,
  * and control it by radio with a second micro:bit.
  */
-//% color="#1A8A87" icon="" block="MintWare Car"
+//% color="#1A8A87" icon="" block="MINTware Car"
 //% groups='["Vehicle", "Remote"]'
 namespace mintwareCar {
     const MAX = 1023

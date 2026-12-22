@@ -1,6 +1,6 @@
 {
     "mintwareCar": "Fahrzeug mit zwei 360°-Servos über Speed und Richtung fahren und per Funk fernsteuern.",
-    "MintCarPin": "Pins von MintWare Car. Es werden nur Pins ohne Konflikte angeboten.",
+    "MintCarPin": "Pins von MINTware Car. Es werden nur Pins ohne Konflikte angeboten.",
     "mintwareCar.drive": "Fährt das Fahrzeug. Speed bewegt es vorwärts oder rückwärts, Richtung lenkt es. Bei Speed 0 dreht es an Ort.",
     "mintwareCar.drive|param|speed": "vorwärts (positiv) oder rückwärts (negativ), von -1023 bis 1023",
     "mintwareCar.drive|param|direction": "rechts (positiv) oder links (negativ), von -1023 bis 1023",

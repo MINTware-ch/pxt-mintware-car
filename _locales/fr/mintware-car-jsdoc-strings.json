@@ -1,6 +1,6 @@
 {
     "mintwareCar": "Faire rouler un véhicule à deux servos 360° avec vitesse et direction, et le piloter par radio.",
-    "MintCarPin": "Broches de MintWare Car. Seules les broches sans conflit sont proposées.",
+    "MintCarPin": "Broches de MINTware Car. Seules les broches sans conflit sont proposées.",
     "mintwareCar.drive": "Fait rouler le véhicule. La vitesse l'avance ou le recule, la direction le dirige. À vitesse 0, il tourne sur place.",
     "mintwareCar.drive|param|speed": "avant (positif) ou arrière (négatif), de -1023 à 1023",
     "mintwareCar.drive|param|direction": "droite (positif) ou gauche (négatif), de -1023 à 1023",
